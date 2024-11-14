@@ -8,6 +8,17 @@ L'objectif ici est d’automatiser les mises à jour et les déploiements pour r
 
 Cette analyse a pour but de trouver des solutions pour la gestion du parc informatique, en se concentrant principalement sur l'automatisation des déploiements sur les postes sous Windows. On va donc s'intéresser à **Microsoft Deployment Toolkit (MDT)** comme solution principale et expliquer comment il peut être combiné avec **Windows Server Update Services (WSUS)** si on veut une gestion plus poussée des mises à jour.
 
+## Infrastructure visée
+### Infrastrucure idéale
+![infra-suggeree](https://github.com/user-attachments/assets/55792efe-fd01-4b05-8196-c8467553bbb6)
+
+Cette nouvelle infrastructure serait idéale pour une entreprise grandissante comme la notre. Cependant, au vu des restrictions, cela ne sera pas possible de mettre en place.
+
+### Infrastructure réelle
+![infra-cible](https://github.com/user-attachments/assets/9888150a-6693-421c-8525-3c7642435b33)
+
+Cette infrastructure sera celle déployée.
+
 ## Analyse des Solutions
 
 ### Microsoft Deployment Toolkit (MDT)
