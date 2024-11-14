@@ -2,11 +2,10 @@
 
 L'entreprise compte environ 100 personnes, chacune avec un poste de travail, ainsi qu’une dizaine de serveurs pour soutenir l’activité. Actuellement, toutes les installations et mises à jour des logiciels se font manuellement, ce qui devient de plus en plus compliqué à mesure que le parc informatique s'agrandit et devient plus diversifié. Le service informatique est constamment débordé, et le processus de déployement et de mise à jour consitue une grosse charge de taille actuellement.
 
-L'objectif ici est d’automatiser les mises à jour et les déploiements pour rendre les interventions sur le parc informatique plus simples et centralisées. L’idée est de trouver une solution qui facilite l’installation des logiciels de base, configure les postes selon les besoins de chaque utilisateur et automatise les mises à jour de façon sécurisée.
-
 ## Objectif
-
 Cette analyse a pour but de trouver des solutions pour la gestion du parc informatique, en se concentrant principalement sur l'automatisation des déploiements sur les postes sous Windows dans une entreprise de taille moyenne.
+
+L'objectif principal du projet est d’automatiser les mises à jour et les déploiements pour rendre les interventions sur le parc informatique plus simples et centralisées. L’idée est de trouver une solution qui facilite l’installation des logiciels de base, configure les postes et met à jour de façon automatisée.
 
 ## Infrastructure visée
 ### Infrastrucure idéale
