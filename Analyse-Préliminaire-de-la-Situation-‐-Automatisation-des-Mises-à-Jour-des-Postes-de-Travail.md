@@ -56,7 +56,7 @@ Ivanti Endpoint Manager est une autre solution payante qui combine déploiement 
 
 2. **SCCM**
    - **Licence SCCM** : Le coût pour une licence SCCM pour 100 postes est compris entre 5 000 CHF et 15 000 CHF par an, selon les fonctionnalités choisies.
-   - **Coût global estimé** : Entre 5 000 CHF et 15 000 CHF par an pour 100 postes.
+   - **Coût global estimé** : Entre 1 000 CHF et 5 000 CHF par an pour 100 postes.
 
 3. **Ivanti Endpoint Manager**
    - **Licence Ivanti Endpoint Manager** : Le coût pour 100 postes est compris entre 15 000 CHF et 25 000 CHF par an, selon les options choisies.
