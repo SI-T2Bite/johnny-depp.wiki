@@ -32,7 +32,7 @@ MDT est un outil gratuit de Microsoft, conçu pour automatiser le déploiement d
   - **Nécessite WSUS pour les mises à jour** : Pour gérer les mises à jour en continu, il faut l'associer avec WSUS.
   - **Configuration complexe** : La mise en place de MDT et la création d'images personnalisées nécessitent un certain effort.
 
-### SCCM (System Center Configuration Manager)
+### SCCM (System Center Configuration Manager) - maintenant appelé MECM (Microsoft Endpoint Configuration Manager)
 SCCM est une solution plus complète qui inclut non seulement le déploiement des images, mais aussi la gestion des mises à jour, des applications et des configurations.
 
 - **Avantages** :
