@@ -80,8 +80,6 @@ Pour notre entreprise, la solution la plus adaptée est **Microsoft Deployment T
 
 ### Conclusion et Recommandations
 
-La combinaison de **MDT** pour les déploiements et **WSUS** pour les mises à jour est la solution la plus adaptée à nos besoins. Elle permet d’automatiser les tâches et de réduire la charge de travail des techniciens.
+La combinaison de **MDT** pour les déploiements et **WSUS** pour les mises à jour est la solution la plus adaptée à nos besoins car nous possèdons déjà une infrastructure (avec les licences) Windows Server. Elle a également été imposée par notre professeur.
 
-C’est une solution économique si l'infrastructure Windows Server est déjà en place. Les solutions comme **SCCM** ou **Ivanti** sont plus coûteuses et plus complexes à mettre en place.
-
-MDT n’est pas adapté pour gérer les machines Linux, il faudra donc procéder à une gestion manuelle pour ces postes.
+Cependant, MDT n’est pas adapté pour gérer les machines Linux, il faudra donc procéder à une gestion manuelle pour ces machines si nécessaire.
