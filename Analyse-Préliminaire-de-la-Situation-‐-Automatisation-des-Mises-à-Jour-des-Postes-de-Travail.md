@@ -65,6 +65,24 @@ Cette analyse a pour but de repérer des solutions de gestion du parc informatiq
 - **Coût élevé** : Ivanti est assez cher, ce qui peut être un frein pour une petite entreprise.
 - **Complexité de mise en place** : Sa configuration initiale est compliquée et demande des compétences avancées.
 
+## Estimation des Coûts (en CHF)
+
+1. **Microsoft Deployment Toolkit (MDT) + WSUS**
+   - **MDT** : Gratuit, inclus avec Windows Server. Aucun coût supplémentaire pour l'outil lui-même.
+   - **WSUS** : Gratuit, inclus avec Windows Server. Cependant, il vous faudra une licence Windows Server, dont le coût varie en fonction de la version choisie (Standard, Datacenter). 
+   - **Coût global estimé** : Si vous avez déjà un serveur Windows, les outils sont gratuits. Seuls les coûts de licences Windows Server et de matériel sont à prévoir. Le prix des licences Windows Server varie entre 1 000 CHF et 3 000 CHF selon la version et la taille de l'entreprise.
+
+2. **Symantec Ghost Solution Suite**
+   - **Licence de Ghost** : Symantec Ghost est une solution payante. Pour un parc d'environ 100 postes, le coût moyen se situe entre 2 000 CHF et 5 000 CHF par an pour la licence et le support.
+   - **Coût global estimé** : Entre 2 000 CHF et 5 000 CHF par an, selon le contrat de licence choisi.
+
+3. **Ivanti Endpoint Manager**
+   - **Licence d'Ivanti Endpoint Manager** : Le coût dépend du nombre d'appareils et des fonctionnalités demandées. Pour 100 postes, les prix varient entre 15 000 CHF et 25 000 CHF par an, selon les options choisies.
+   - **Coût global estimé** : Entre 15 000 CHF et 25 000 CHF par an pour 100 postes.
+
+Les prix sont approximatifs et peuvent varier en fonction des contrats et des options choisies.
+
+
 ## Comparaison et Choix de la Solution
 
 | Solution | Fonctionnalités principales | Avantages | Inconvénients |
@@ -82,11 +100,9 @@ Pour notre entreprise, le meilleur choix est de partir avec **Microsoft Deployme
 - **Intégration avec notre architecture actuelle** : MDT et WSUS s’intègrent bien avec l'environnement Windows, ce qui minimise les coûts et la complexité d’implémentation.
 
 ### Conclusion et Recommandations
+La combinaison de **MDT** pour les déploiements et **WSUS** pour les mises à jour est la solution la plus adaptée à l'entreprise. Elle permet d'automatiser les tâches, réduisant la charge de travail des techniciens.
 
-La combinaison de **MDT** pour les déploiements initiaux et de **WSUS** pour la gestion des mises à jour est adaptée aux besoins de notre entreprise. Cette solution allège la charge de travail des techniciens en automatisant les tâches informatiques, et elle assure une bonne couverture en matière de sécurité et de personnalisation des postes.
+C'est une solution économique si l'infrastructure Windows Server est déjà en place. Les solutions comme **Symantec Ghost** ou **Ivanti** sont plus coûteuses.
 
-**Limitations** :
-- MDT ne fonctionne pas pour les machines Linux, ce qui nécessitera des installations manuelles pour les postes de développement sous Linux.
-- La configuration initiale de MDT demande un certain effort pour assurer la qualité des images et des déploiements automatisés.
+MDT n'offre pas de support pour Linux.
 
-En termes de **coût**, **compatibilité** et **simplicité d'utilisation**, cette solution est la plus adaptée pour répondre aux besoins actuels et futurs en gestion de parc informatique.
