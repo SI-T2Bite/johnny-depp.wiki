@@ -17,7 +17,7 @@ Cette analyse a pour but de repérer des solutions de gestion du parc informatiq
 #### Fonctionnalités principales
 - **Création et déploiement d'images personnalisées** : MDT permet de préparer des images avec les logiciels et paramètres spécifiques pour chaque groupe d’utilisateurs.
 - **Automatisation des installations** : MDT peut installer le système d'exploitation et les logiciels de façon automatique selon les profils des utilisateurs.
-- **Compatibilité Active Directory (AD)** : MDT s’intègre avec AD pour appliquer les configurations et politiques de groupes.
+- **Compatibilité Active Directory (AD)** : MDT s’intègre avec l'AD pour appliquer les configurations et politiques de groupes.
 
 #### Avantages
 - **Gratuit** : MDT est inclus avec Windows Server, donc pas de frais supplémentaires.
