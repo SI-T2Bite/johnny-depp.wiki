@@ -10,60 +10,42 @@ Cette analyse a pour but de trouver des solutions pour la gestion du parc inform
 
 ## Analyse des Solutions
 
-### 1. Microsoft Deployment Toolkit (MDT)
+### Microsoft Deployment Toolkit (MDT)
+MDT est un outil gratuit de Microsoft, conçu pour automatiser le déploiement des systèmes Windows. Il permet de créer des images personnalisées et de déployer des configurations sur les postes.
 
-**MDT** est un outil gratuit de Microsoft qui permet d’automatiser le déploiement des images Windows. Il permet de créer des images personnalisées pour chaque département, incluant les applications et configurations nécessaires, et de les déployer automatiquement sur tous les postes.
+- **Avantages** :
+  - **Gratuit** : Inclus avec Windows Server, sans coûts supplémentaires.
+  - **Personnalisation** : Permet de configurer les installations pour chaque groupe d’utilisateurs.
+  - **Intégration Active Directory** : Facilement intégré avec les politiques et groupes d'utilisateurs de l'entreprise.
+  
+- **Inconvénients** :
+  - **Limité aux déploiements initiaux** : Conçu principalement pour les installations initiales et non pour les mises à jour continues.
+  - **Nécessite WSUS pour les mises à jour** : Pour gérer les mises à jour en continu, il faut l'associer avec WSUS.
+  - **Configuration complexe** : La mise en place de MDT et la création d'images personnalisées nécessitent un certain effort et expertise.
 
-#### Fonctionnalités principales
-- **Création et déploiement d'images personnalisées** : MDT permet de préparer des images avec les logiciels et paramètres spécifiques pour chaque groupe d'utilisateurs.
-- **Automatisation des installations** : MDT peut installer le système d'exploitation et les logiciels de façon automatique, selon le profil de chaque utilisateur.
-- **Compatibilité avec Active Directory (AD)** : MDT s'intègre avec AD pour appliquer les configurations et les politiques de groupes.
+### SCCM (System Center Configuration Manager)
+SCCM est une solution plus complète qui inclut non seulement le déploiement des images, mais aussi la gestion des mises à jour, des applications et des configurations.
 
-#### Avantages
-- **Gratuit** : MDT est inclus avec Windows Server, ce qui évite des coûts supplémentaires.
-- **Personnalisation du déploiement** : Il permet de configurer les installations selon les besoins de chaque département.
-- **Intégration avec WSUS** : Si nécessaire, MDT peut être couplé avec WSUS pour gérer les mises à jour de sécurité de manière plus complète.
+- **Avantages** :
+  - **Solution complète** : Gère le déploiement des images, des mises à jour et des logiciels.
+  - **Automatisation** : Permet une gestion entièrement automatisée des systèmes.
+  - **Support multiplateforme** : Compatible avec plusieurs systèmes d’exploitation et applications tierces.
 
-#### Inconvénients
-- **Limité aux déploiements initiaux** : MDT est surtout utile pour les installations initiales, mais il n'est pas conçu pour gérer les mises à jour en continu.
-- **Nécessite WSUS pour les mises à jour continues** : Si on veut gérer les mises à jour de façon continue, il faut utiliser WSUS en complément de MDT.
-- **Complexité de configuration** : La configuration initiale de MDT demande un certain effort pour créer des images personnalisées et automatiser les installations.
+- **Inconvénients** :
+  - **Coût élevé** : Solution payante, souvent trop coûteuse pour des entreprises de taille moyenne.
+  - **Complexité d’installation** : La mise en place de SCCM est complexe et demande un personnel qualifié pour la configuration et la maintenance.
 
-### 2. System Center Configuration Manager (SCCM)
+### Ivanti Endpoint Manager
+Ivanti Endpoint Manager est une autre solution payante qui combine déploiement d'images, gestion des mises à jour et des applications, avec un support multiplateforme (Windows et Linux).
 
-**SCCM** (System Center Configuration Manager) est une solution plus complète de Microsoft pour gérer les parcs informatiques. Elle inclut des fonctionnalités de déploiement d’images, de gestion des mises à jour et des applications, et permet de gérer à distance les postes.
+- **Avantages** :
+  - **Solution tout-en-un** : Permet de gérer aussi bien les déploiements que les mises à jour de sécurité et les applications.
+  - **Support multiplateforme** : Compatible avec Windows et Linux, idéal pour les environnements mixtes.
+  - **Automatisation** : Permet d'automatiser la gestion de parc et la mise à jour des systèmes.
 
-#### Fonctionnalités principales
-- **Gestion centralisée des mises à jour** : SCCM permet de déployer des correctifs pour Windows et d'autres applications à distance.
-- **Déploiement d’images et gestion des applications** : Il peut déployer des images et des applications spécifiques selon les besoins des utilisateurs.
-- **Automatisation et gestion à distance** : SCCM permet d’automatiser les installations et de gérer les configurations à distance, ce qui réduit la charge de travail pour l’équipe IT.
-
-#### Avantages
-- **Solution tout-en-un** : SCCM permet de gérer non seulement les déploiements, mais aussi les mises à jour et les applications, le tout en un seul endroit.
-- **Intégration avec Active Directory (AD)** : SCCM s'intègre facilement avec AD pour appliquer les bonnes configurations et politiques.
-- **Automatisation poussée** : L'outil permet une grande automatisation des tâches, ce qui allège considérablement la gestion des systèmes.
-
-#### Inconvénients
-- **Coût élevé** : SCCM est une solution payante, ce qui peut être un frein pour une petite entreprise comme la nôtre.
-- **Mise en place complexe** : L’installation et la configuration de SCCM sont assez complexes, et demandent une expertise technique avancée.
-
-### 3. Ivanti Endpoint Manager (anciennement LANDesk)
-
-**Ivanti Endpoint Manager** est une solution complète pour gérer les parcs informatiques, y compris le déploiement d’images, la gestion des mises à jour et des applications pour Windows et d'autres plateformes.
-
-#### Fonctionnalités principales
-- **Gestion centralisée des mises à jour** : Ivanti permet de déployer les correctifs de sécurité sur les systèmes d'exploitation et les logiciels.
-- **Déploiement d’images et de logiciels** : Ivanti peut déployer des images et des logiciels adaptés aux besoins des utilisateurs.
-- **Automatisation des tâches** : L'outil permet d’automatiser les installations, les mises à jour et les configurations de sécurité.
-
-#### Avantages
-- **Solution complète** : Ivanti combine déploiement d'images et gestion des mises à jour, tout en étant très personnalisable.
-- **Multiplateforme** : Compatible avec Windows et Linux, ce qui peut être utile pour gérer des postes non-Windows.
-- **Automatisation poussée** : L'outil permet d’automatiser de nombreuses tâches, ce qui réduit la charge de travail pour l’équipe informatique.
-
-#### Inconvénients
-- **Coût élevé** : Ivanti est également une solution payante, et son prix peut être un obstacle pour les petites entreprises.
-- **Complexité de mise en place** : La configuration initiale de l'outil est assez complexe et nécessite un certain niveau d’expertise.
+- **Inconvénients** :
+  - **Coût élevé** : Solution coûteuse, particulièrement pour une entreprise de taille moyenne.
+  - **Configuration complexe** : Nécessite une expertise technique pour la mise en place et la gestion.
 
 ## Estimation des Coûts (en CHF)
 
