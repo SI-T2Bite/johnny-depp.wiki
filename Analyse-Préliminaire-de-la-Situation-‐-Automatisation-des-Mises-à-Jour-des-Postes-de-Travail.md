@@ -78,7 +78,7 @@ Pour notre entreprise, la solution la plus adaptée est **Microsoft Deployment T
 - **WSUS** peut être utilisé pour gérer les mises à jour de sécurité sur les postes une fois qu'ils sont déployés.
 - **Compatibilité avec l’infrastructure actuelle** : MDT et WSUS s’intègrent parfaitement avec notre environnement Windows, ce qui rend leur mise en place plus simple et moins coûteuse.
 
-### Conclusion et Recommandations
+### Conclusion
 
 La combinaison de **MDT** pour les déploiements et **WSUS** pour les mises à jour est la solution la plus adaptée à nos besoins car nous possèdons déjà une infrastructure (avec les licences) Windows Server. Elle a également été imposée par notre professeur.
 
