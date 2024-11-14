@@ -1,12 +1,12 @@
 ## Contexte et Problématique
 
-L'entreprise compte environ 100 personnes, chacune avec un poste de travail, ainsi qu’une dizaine de serveurs pour soutenir l’activité. Actuellement, toutes les installations et mises à jour des logiciels se font manuellement, ce qui devient de plus en plus compliqué à mesure que le parc informatique s'agrandit et devient plus diversifié. Les trois techniciens du service informatique sont constamment débordés, et cette méthode entraîne des erreurs fréquentes et des ralentissements.
+L'entreprise compte environ 100 personnes, chacune avec un poste de travail, ainsi qu’une dizaine de serveurs pour soutenir l’activité. Actuellement, toutes les installations et mises à jour des logiciels se font manuellement, ce qui devient de plus en plus compliqué à mesure que le parc informatique s'agrandit et devient plus diversifié. Le service informatique est constamment débordé, et le processus de déployement et de mise à jour consitue une grosse charge de taille actuellement.
 
 L'objectif ici est d’automatiser les mises à jour et les déploiements pour rendre les interventions sur le parc informatique plus simples et centralisées. L’idée est de trouver une solution qui facilite l’installation des logiciels de base, configure les postes selon les besoins de chaque utilisateur et automatise les mises à jour de façon sécurisée.
 
 ## Objectif
 
-Cette analyse a pour but de trouver des solutions pour la gestion du parc informatique, en se concentrant principalement sur l'automatisation des déploiements sur les postes sous Windows. On va donc s'intéresser à **Microsoft Deployment Toolkit (MDT)** comme solution principale et expliquer comment il peut être combiné avec **Windows Server Update Services (WSUS)** si on veut une gestion plus poussée des mises à jour.
+Cette analyse a pour but de trouver des solutions pour la gestion du parc informatique, en se concentrant principalement sur l'automatisation des déploiements sur les postes sous Windows dans une entreprise de taille moyenne.
 
 ## Infrastructure visée
 ### Infrastrucure idéale
@@ -25,26 +25,25 @@ Cette infrastructure sera celle déployée.
 MDT est un outil gratuit de Microsoft, conçu pour automatiser le déploiement des systèmes Windows. Il permet de créer des images personnalisées et de déployer des configurations sur les postes.
 
 - **Avantages** :
-  - **Gratuit** : Inclus avec Windows Server, sans coûts supplémentaires.
-  - **Personnalisation** : Permet de configurer les installations pour chaque groupe d’utilisateurs.
+  - **Gratuit** : Inclus avec Windows Server, sans coûts supplémentaires dans notre cas.
   - **Intégration Active Directory** : Facilement intégré avec les politiques et groupes d'utilisateurs de l'entreprise.
   
 - **Inconvénients** :
   - **Limité aux déploiements initiaux** : Conçu principalement pour les installations initiales et non pour les mises à jour continues.
   - **Nécessite WSUS pour les mises à jour** : Pour gérer les mises à jour en continu, il faut l'associer avec WSUS.
-  - **Configuration complexe** : La mise en place de MDT et la création d'images personnalisées nécessitent un certain effort et expertise.
+  - **Configuration complexe** : La mise en place de MDT et la création d'images personnalisées nécessitent un certain effort.
 
 ### SCCM (System Center Configuration Manager)
 SCCM est une solution plus complète qui inclut non seulement le déploiement des images, mais aussi la gestion des mises à jour, des applications et des configurations.
 
 - **Avantages** :
   - **Solution complète** : Gère le déploiement des images, des mises à jour et des logiciels.
-  - **Automatisation** : Permet une gestion entièrement automatisée des systèmes.
-  - **Support multiplateforme** : Compatible avec plusieurs systèmes d’exploitation et applications tierces.
+  - **Automatisation** :
+  - **Support multiplateforme**
 
 - **Inconvénients** :
   - **Coût élevé** : Solution payante, souvent trop coûteuse pour des entreprises de taille moyenne.
-  - **Complexité d’installation** : La mise en place de SCCM est complexe et demande un personnel qualifié pour la configuration et la maintenance.
+  - **Complexité d’installation** : Nécessite une bonne gestion de l'outil et un bon suivi (documentation) pour assurer le maintien et le suivi.
 
 ### Ivanti Endpoint Manager
 Ivanti Endpoint Manager est une autre solution payante qui combine déploiement d'images, gestion des mises à jour et des applications, avec un support multiplateforme (Windows et Linux).
@@ -55,8 +54,7 @@ Ivanti Endpoint Manager est une autre solution payante qui combine déploiement 
   - **Automatisation** : Permet d'automatiser la gestion de parc et la mise à jour des systèmes.
 
 - **Inconvénients** :
-  - **Coût élevé** : Solution coûteuse, particulièrement pour une entreprise de taille moyenne.
-  - **Configuration complexe** : Nécessite une expertise technique pour la mise en place et la gestion.
+  - **Coût élevé** : Cette solution peut être couteuse pour une entreprise de taille moyenne.
 
 ## Estimation des Coûts (en CHF)
 
