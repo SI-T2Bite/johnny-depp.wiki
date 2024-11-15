@@ -43,26 +43,21 @@ SCCM est une solution plus complète qui inclut non seulement le déploiement de
 
 - **Avantages** :
   - **Solution complète** : Gère le déploiement des images, des mises à jour et des logiciels.
-  - **Automatisation** : Permet une gestion avancée et automatisée des tâches courantes.
   - **Support multiplateforme** : Compatible avec Windows, Linux et macOS.
 
 - **Inconvénients** :
   - **Coût élevé** : Solution payante, souvent trop coûteuse pour des entreprises de taille moyenne.
-  - **Complexité d’installation** : Nécessite une bonne gestion de l'outil et une documentation rigoureuse.
 
 ### FOG Project
 
-FOG Project est une solution open source gratuite, axée sur le clonage et le déploiement d'images système. Elle est particulièrement adaptée aux réseaux locaux et s’utilise via une interface web.
+FOG Project est une solution open source gratuite, axée sur le clonage et le déploiement d'images système. Elle s’utilise via une interface web.
 
 - **Avantages** :
   - **Gratuit** : Aucune licence requise, solution entièrement open source.
-  - **Interface web intuitive** : Facilite l’utilisation et le suivi des déploiements.
-  - **Support multiplateforme** : Compatible avec Windows, Linux et macOS.
+  - **Support multiplateforme** : Windows, Linux et macOS.
 
 - **Inconvénients** :
   - **Fonctionnalités limitées pour les mises à jour continues** : Conçu principalement pour les installations initiales ; nécessite un complément comme WSUS pour la gestion continue des mises à jour.
-  - **Dépendance au réseau local** : Fonctionne principalement dans des environnements locaux, moins adapté aux déploiements distants.
-  - **Bande passante réseau** : Les déploiements en masse peuvent saturer le réseau.
 
 ## Estimation des Coûts (en CHF)
 
@@ -76,8 +71,7 @@ FOG Project est une solution open source gratuite, axée sur le clonage et le d�
    - **Coût global estimé** : Entre 5 000 CHF et 15 000 CHF par an pour 100 postes.
 
 3. **FOG Project**
-   - **FOG Project** : Gratuit, solution open source.
-   - **Coût global estimé** : Nécessite un serveur dédié, avec un coût matériel estimé entre 1 000 CHF et 2 000 CHF.
+   - **FOG Project** : solution open source
 
 ## Comparaison et Choix de la Solution
 
