@@ -11,14 +11,13 @@ L'objectif principal du projet est d’automatiser les mises à jour et les dép
 ## Infrastructure réseau
 
 ### Infrastructure idéale
-
-![infra-suggeree](https://github.com/user-attachments/assets/55792efe-fd01-4b05-8196-c8467553bbb6)
+![infra1](https://github.com/user-attachments/assets/0e437064-7ee3-4802-b4c1-d6a8ef38bbe5)
 
 Cette nouvelle infrastructure serait idéale pour une entreprise grandissante comme la nôtre. Cependant, au vu des restrictions, cela ne sera pas possible de mettre en place.
 
 ### Infrastructure réelle
 
-![infra-cible](https://github.com/user-attachments/assets/9888150a-6693-421c-8525-3c7642435b33)
+![infra2](https://github.com/user-attachments/assets/a75e3dbf-ffcb-4a10-90eb-12059d9796cc)
 
 Cette infrastructure n'est pas idéalement conçue. Elle ne répond pas aux critères de bonnes pratiques (séparation des réseaux, filtrage entre la zone serveurs et utilisateurs...). Elle sera déployée pour correspondre aux restrictions mises en place dans le cahier des charges.
 
