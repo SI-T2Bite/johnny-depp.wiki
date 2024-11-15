@@ -8,7 +8,7 @@ Cette analyse a pour but de trouver des solutions pour la gestion du parc inform
 
 L'objectif principal du projet est d’automatiser les mises à jour et les déploiements pour rendre les interventions sur le parc informatique plus simples et centralisées. L’idée est de trouver une solution qui facilite l’installation des logiciels de base, configure les postes et met à jour de façon automatisée.
 
-## Infrastructure visée
+## Infrastructure réseau
 
 ### Infrastructure idéale
 
@@ -97,9 +97,6 @@ Pour mettre en place cette solution, deux serveurs distincts seront installés a
 
 - **Un serveur dédié à MDT et WSUS** : pour la gestion et le déploiement des postes Windows.
 - **Un serveur dédié à FOG** : pour gérer les postes Linux et les scénarios où FOG est le plus adapté.
-
-Cette double solution, avec des serveurs spécialisés, nous permettra de gérer efficacement notre parc informatique, en réduisant les coûts et en garantissant une flexibilité optimale.
-
 
 ### Conclusion finale
 
