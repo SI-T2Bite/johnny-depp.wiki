@@ -16,7 +16,7 @@ Cette nouvelle infrastructure serait idéale pour une entreprise grandissante co
 ### Infrastructure réelle
 ![infra-cible](https://github.com/user-attachments/assets/9888150a-6693-421c-8525-3c7642435b33)
 
-Cette infrastructure n'est pas idéalement conçue. Elle ne répond pas aux critères de bonnes pratiques (spéparation des réseaux, filtrage entre la zone serveur et utilisateurs..) mais est fonctionnelle. Elle sera donc déployé ainsi pour correspondre au restriction mise en place dans le cahier des charges.
+Cette infrastructure n'est pas idéalement conçue. Elle ne répond pas aux critères de bonnes pratiques (séparation des réseaux, filtrage entre la zone serveurs et utilisateurs..). Elle sera déployée pour correspondre au restriction mise en place dans le cahier des charges.
 
 ## Analyse des Solutions
 
