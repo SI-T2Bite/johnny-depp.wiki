@@ -81,21 +81,25 @@ FOG Project est une solution open source gratuite, axée sur le clonage et le d�
 | **SCCM** | Gestion complète du parc, mises à jour   | Solution complète, intégration AD poussée  | Coût élevé, complexe à configurer           |
 | **FOG**  | Clonage d’images, interface web          | Gratuit, open source, intuitif             | Limité aux installations initiales          |
 
-## Solution retenue : **MDT et FOG Project**
+## Solution Retenue
 
-Pour notre entreprise, la combinaison de **Microsoft Deployment Toolkit (MDT)** et **FOG Project** est retenue pour répondre à nos besoins en matière de déploiement et de gestion des postes. 
+Pour notre entreprise, nous avons choisi de combiner **Microsoft Deployment Toolkit (MDT)** avec **FOG Project** afin de répondre pleinement aux besoins en déploiement et gestion de postes.
 
-- **MDT et WSUS** : 
-  - **MDT** sera utilisé pour déployer des images Windows personnalisées, adaptées aux besoins spécifiques de chaque département.
-  - **WSUS** prendra en charge la gestion des mises à jour continues, garantissant la sécurité des postes après leur déploiement.
+- **MDT et WSUS** :
+    - **MDT** sera utilisé pour déployer des images Windows personnalisée.
+    - **WSUS** complétera MDT afin de garantir le suivi des mises à jours Windows.
 
-- **FOG Project** : 
-  - FOG sera déployé comme solution complémentaire pour gérer les postes non-Windows (Linux et macOS) et fournir une alternative simplifiée pour certains déploiements nécessitant un outil léger et rapide. 
-  - Sa nature open source et son interface web intuitive en font un choix adapté pour la gestion des postes dans des scénarios spécifiques.
+- **FOG Project** :
+    - **FOG** sera déployé en tant que solution complémentaire, particulièrement utile pour la gestion des postes non-Windows, comme Linux et macOS.
+### Déploiement des Serveurs
 
-Deux serveurs distincts seront mis en place pour garantir la fiabilité et la spécialisation des tâches : 
-- Un serveur dédié à MDT et WSUS pour la gestion du parc Windows.
-- Un serveur dédié à FOG pour la prise en charge des postes Linux et des scénarios où FOG est mieux adapté.
+Pour mettre en place cette solution, deux serveurs distincts seront installés afin de garantir la répartition des tâches et une fiabilité optimale :
+
+- **Un serveur dédié à MDT et WSUS** : pour la gestion et le déploiement des postes Windows.
+- **Un serveur dédié à FOG** : pour gérer les postes Linux et les scénarios où FOG est le plus adapté.
+
+Cette double solution, avec des serveurs spécialisés, nous permettra de gérer efficacement notre parc informatique, en réduisant les coûts et en garantissant une flexibilité optimale.
+
 
 ### Conclusion finale
 
