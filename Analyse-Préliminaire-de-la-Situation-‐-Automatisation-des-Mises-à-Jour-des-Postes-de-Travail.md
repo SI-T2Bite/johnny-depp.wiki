@@ -16,13 +16,13 @@ L'objectif principal du projet est d’automatiser les mises à jour et les dép
 Cette nouvelle infrastructure serait idéale pour une entreprise grandissante comme la nôtre. Cependant, au vu des restrictions, cela ne sera pas possible de mettre en place.
 
 #### Informations
-**Serveur de déploiement**
+*Serveur de déploiement*
 |Hostname|IP|Services|
 |--------|--|--------|
 |Deploy1|10.10.10.5|DHCP, MDT, WSUS|
 |Deploy2|10.10.10.6|FOG project|
 
-**Machine utilisateurs - Exemple**
+*Machine utilisateurs - Exemple*
 |Hostname|IP|
 |--------|--|
 |Station1|10.10.20.100|
@@ -37,13 +37,13 @@ Cette nouvelle infrastructure serait idéale pour une entreprise grandissante co
 Cette infrastructure n'est pas idéalement conçue. Elle ne répond pas aux critères de bonnes pratiques (séparation des réseaux, filtrage entre la zone serveurs et utilisateurs...). Elle sera déployée pour correspondre aux restrictions mises en place dans le cahier des charges.
 
 #### Informations
-**Serveur de déploiement**
+*Serveur de déploiement*
 |Hostname|IP|Services|
 |--------|--|--------|
 |Deploy1|10.10.10.5|DHCP, MDT, WSUS|
 |Deploy2|10.10.10.6|FOG project|
 
-**Machine utilisateurs - Exemple**
+*Machine utilisateurs - Exemple*
 |Hostname|IP|
 |--------|--|
 |Station1|10.10.10.100|
