@@ -132,3 +132,5 @@ Pour mettre en place cette solution, deux serveurs distincts seront installés a
 En conclusion, nous déploieront deux solutions : MDT et FOG afin de répondre au mieux au besoin de l'entreprise.
 1. **MDT & WSUS** offre une solution robuste qui peut être directement intégrée dans l'infrastructure existante. 
 2. **FOG Project** offre une solution légère permettant de déployer des également des machines Linux.
+
+Cela sera déployée sur le réseau existant actuel, sans modification. Nous pensons cependant qu'une mise à niveau du réseau en prenant compte des bonnes pratiques (utilisation de sous-réseau, filtrage réseau etc..) est nécessaire au vu de l'expension rapide de l'entrepise. Cela renforcera la situation la sécurité qui est un point majeur aujourd'hui.
