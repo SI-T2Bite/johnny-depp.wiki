@@ -32,8 +32,6 @@ Cette nouvelle infrastructure serait idéale pour une entreprise grandissante co
 |StationX|10.10.20.200|
 
 ### Infrastructure réelle
-
-![infra2](https://github.com/user-attachments/assets/a75e3dbf-ffcb-4a10-90eb-12059d9796cc)
 ![infra_cible](https://github.com/user-attachments/assets/ef26cff5-f544-42d6-8237-289314861d80)
 
 
