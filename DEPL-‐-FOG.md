@@ -2,7 +2,6 @@
 
 > Yann & Anthony - SI-T2b
 
-> [https://docs.fogproject.org/en/latest/installation/server/install-fog-server/](https://docs.fogproject.org/en/latest/installation/server/install-fog-server/#alternatives)
 > Cahier des charges disponibles [ici](https://media.githubusercontent.com/media/SI-T2Bite/johnny-depp/refs/heads/main/DEPL%20-%20CdC.pdf)
 
 # Infrastructure
@@ -10,6 +9,7 @@
 ![infra-fog.png](https://media.githubusercontent.com/media/SI-T2Bite/johnny-depp/refs/heads/main/images/fog/infra-fog.png)
 
 # Installation de FOG
+> [https://docs.fogproject.org/en/latest/installation/server/install-fog-server/](https://docs.fogproject.org/en/latest/installation/server/install-fog-server/#alternatives)
 
 ```bash
 sudo -i
