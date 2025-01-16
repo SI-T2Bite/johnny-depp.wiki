@@ -1,3 +1,5 @@
+# Analyse préliminaire de la situation
+
 ## Contexte et Problématique
 
 L'entreprise compte environ 100 personnes, chacune avec un poste de travail, ainsi qu’une dizaine de serveurs pour soutenir l’activité. Actuellement, toutes les installations et mises à jour des logiciels se font manuellement, ce qui devient de plus en plus compliqué à mesure que le parc informatique s'agrandit et devient plus diversifié. Le service informatique est constamment débordé, et le processus de déploiement et de mise à jour constitue une grosse charge de travail actuellement.
