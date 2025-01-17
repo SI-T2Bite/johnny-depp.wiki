@@ -8,6 +8,12 @@
 
 ![infra-fog.png](https://media.githubusercontent.com/media/SI-T2Bite/johnny-depp/refs/heads/main/images/fog/infra-fog.png)
 
+# Machine FOG
+> Debian 12 (bookworm)<br>
+> 100 Go SCSI<br>
+> 2 Go RAM<br>
+> 2 CPU cores
+
 # Installation de FOG
 > [https://docs.fogproject.org/en/latest/installation/server/install-fog-server/](https://docs.fogproject.org/en/latest/installation/server/install-fog-server/#alternatives)
 
