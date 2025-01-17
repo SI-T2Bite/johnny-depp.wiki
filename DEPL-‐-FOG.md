@@ -42,10 +42,10 @@ cd fogproject/bin
 ## Répertoire des images modèles
 
 ```bash
-# mkdir /images_FOG
-# chmod 0777 /images_FOG
-# rsync -ahcP /images/ /images_FOG
-# chown fogproject:root -R /images_FOG
+mkdir /images_FOG
+chmod 0777 /images_FOG
+rsync -ahcP /images/ /images_FOG
+chown fogproject:root -R /images_FOG
 
 sed "s/storageLocation='\/images'/storageLocation='\/images_FOG'/g" -i /opt/fog/.fogsettings
 sed "s/\/images /\/images_FOG /g" -i /etc/exports
