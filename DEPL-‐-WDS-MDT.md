@@ -14,6 +14,9 @@
 > 2 CPU cores
 
 # Installation de WDS/MDT
-> [https://www.reddit.com/r/MDT/comments/p32trm/mdt_errors_while_after_moving_to_a_new_server/](https://www.reddit.com/r/MDT/comments/p32trm/mdt_errors_while_after_moving_to_a_new_server/)
-> [https://neptunet.fr/mdt-deploy/#3](https://neptunet.fr/mdt-deploy/#3)
+
+> [https://www.reddit.com/r/MDT/comments/p32trm/mdt_errors_while_after_moving_to_a_new_server/](https://www.reddit.com/r/MDT/comments/p32trm/mdt_errors_while_after_moving_to_a_new_server/)<br>
+> [https://neptunet.fr/mdt-deploy/#3](https://neptunet.fr/mdt-deploy/#3)<br>
 > [https://askme4tech.com/how-deploy-windows-image-using-mdt-wsus-and-wds](https://askme4tech.com/how-deploy-windows-image-using-mdt-wsus-and-wds)
+
+# Configuration de MDT
